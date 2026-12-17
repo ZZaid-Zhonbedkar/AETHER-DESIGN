@@ -1,1 +1,0 @@
-"""AETHER core application components."""
